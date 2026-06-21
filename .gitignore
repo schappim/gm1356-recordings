@@ -1,0 +1,18 @@
+# your data / outputs — don't commit
+*.csv
+*.bin
+recordings.csv
+live.csv
+
+# datasheets / manuals / screenshots (copyrighted)
+*.pdf
+*.avif
+*.jpg
+*.png
+
+# python
+__pycache__/
+*.pyc
+.venv*/
+venv/
+.DS_Store
